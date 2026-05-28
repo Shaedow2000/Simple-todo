@@ -5,5 +5,5 @@ export default async function getTodos(limit) {
 
   const todos = await reponse.json();
 
-  return { status: reponse.status, data: todos };
+  return { todos };
 }
