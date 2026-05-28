@@ -1,6 +1,7 @@
 .heading {
     font-size: 36px;
     text-align: center;
+    text-decoration: underline;
 }
 
 .items-holder {
@@ -23,7 +24,8 @@
 .section h3 {
     font-weight: 500;
 }
-.section button {
+
+.button {
     background: white;
     border-radius: 12px;
     padding: 10px;
@@ -31,11 +33,11 @@
 }
 
 @media (hover: hover) and (pointer: fine) {
-    .section button:hover {
+    .button:hover {
         transform: scale(1.1);
     }
 }
 
-.section button:active {
+.button:active {
     transform: scale(0.9);
 }

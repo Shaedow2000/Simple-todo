@@ -9,6 +9,9 @@ function Home() {
     <>
       <Heading value={"Incomplete todos"} />
       <Section items={todos} />
+      <button className="button" id="show-more">
+        Show more...
+      </button>
     </>
   );
 }
