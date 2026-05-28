@@ -1,14 +1,14 @@
-import { useLoaderData, useNavigate, useParams } from "react-router";
+import { useLoaderData, useSearchParams } from "react-router";
 import Heading from "../components/Heading";
 import Section from "../components/Section";
 
 function Home() {
-  const navigate = useNavigate();
-  const params = useParams();
+  const [searchParams, setSearchParams] = useSearchParams();
   const { todos } = useLoaderData();
 
   function handleClick() {
-    navigate(`/?page=${params.page ? params.limit + 1 : 2}`);
+    const page = searchParams.get("page");
+    setSearchParams({ page: Number(page) + 1 });
   }
 
   return (

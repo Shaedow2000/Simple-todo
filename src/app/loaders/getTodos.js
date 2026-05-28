@@ -1,9 +1,9 @@
-export default async function getTodos(limit) {
-  const reponse = await fetch(
-    `https://jsonplaceholder.typicode.com/todos?_limit=${limit}`,
-  );
+import getTodos from "../utils/getTodos";
 
-  const todos = await reponse.json();
+export default async function getTodosLoader({ request }) {
+  const url = new URL(request.url);
+  const searchParams = url.searchParams;
+  const page = searchParams.get("page");
 
-  return { todos };
+  return getTodos(10, page);
 }

@@ -1,7 +1,7 @@
 import { createBrowserRouter } from "react-router";
 import RootLayout from "./layout/Root";
 import AppLayout from "./layout/App";
-import getTodos from "./app/loaders/getTodos";
+import getTodosLoader from "./app/loaders/getTodos";
 import Home from "./app/pages/Home";
 
 const router = createBrowserRouter([
@@ -14,7 +14,7 @@ const router = createBrowserRouter([
         children: [
           {
             index: true,
-            loader: () => getTodos(10),
+            loader: getTodosLoader,
             Component: Home,
           },
           {
