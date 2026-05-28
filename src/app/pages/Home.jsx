@@ -6,10 +6,10 @@ function Home() {
   const { todos } = useLoaderData();
 
   return (
-    <main>
+    <>
       <Heading value={"Incomplete todos"} />
       <Section items={todos} />
-    </main>
+    </>
   );
 }
 
