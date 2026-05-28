@@ -1,11 +1,31 @@
 import { createBrowserRouter } from "react-router";
 import RootLayout from "./layout/Root";
+import AppLayout from "./layout/App";
 
 const router = createBrowserRouter([
   {
-    path: "/",
     Component: RootLayout,
-    children: [],
+    children: [
+      {
+        path: "/",
+        Component: AppLayout,
+        children: [
+          {
+            index: true,
+            Component: () => {},
+          },
+          {
+            path: "new",
+            Component: () => {},
+          },
+          {
+            path: "task/:id",
+            loader: () => {},
+            Component: () => {},
+          },
+        ],
+      },
+    ],
   },
 ]);
 
