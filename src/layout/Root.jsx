@@ -1,7 +1,7 @@
-import "./Layout.css";
+import "./Root.css";
 
 function RootLayout() {
-  return <></>;
+  return <section id="root-layout"></section>;
 }
 
 export default RootLayout;
