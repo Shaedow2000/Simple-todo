@@ -1,5 +1,5 @@
 import { createBrowserRouter } from "react-router";
-import RootLayout from "./Layout";
+import RootLayout from "./layout/Root";
 
 const router = createBrowserRouter([
   {
