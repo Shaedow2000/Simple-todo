@@ -1,4 +1,4 @@
-import "./layout.css";
+import "./layouts.css";
 
 import { Outlet } from "react-router";
 
