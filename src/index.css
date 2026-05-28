@@ -1,15 +1,15 @@
 html,
-body {
+body,
+#root {
     margin: 0;
     padding: 0;
     width: 100vw;
-    height: fit-content;
-    min-width: 100vw;
-    min-height: 100vh;
     background: whitesmoke;
+    box-sizing: border-box;
 }
 
 * {
+    box-sizing: border-box;
     transition: ease-in 300ms;
     font-family:
         system-ui,
