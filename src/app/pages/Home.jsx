@@ -1,9 +1,10 @@
-import { useLoaderData, useSearchParams } from "react-router";
+import { useLoaderData, useSearchParams, useNavigation } from "react-router";
 import Heading from "../components/Heading";
 import Section from "../components/Section";
 
 function Home() {
   const [searchParams, setSearchParams] = useSearchParams();
+  const navigation = useNavigation();
   const { todos } = useLoaderData();
 
   function handleClick() {
@@ -16,7 +17,7 @@ function Home() {
       <Heading value={"Incomplete todos"} />
       <Section items={todos} />
       <button className="button" onClick={handleClick}>
-        Show more...
+        {navigation.state === "loading" ? "Loading..." : "Show more"}
       </button>
     </>
   );
