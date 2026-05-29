@@ -1,9 +1,16 @@
 export default async function getTodos(limit, page, completition) {
-  const reponse = await fetch(
-    `https://jsonplaceholder.typicode.com/todos?_limit=${page ? limit * page : limit}&completed=${completition === "completed"}`,
-  );
+  let response;
+  if (completition !== "all") {
+    response = await fetch(
+      `https://jsonplaceholder.typicode.com/todos?_limit=${page ? limit * page : limit}&completed=${completition === "completed"}`,
+    );
+  } else {
+    response = await fetch(
+      `https://jsonplaceholder.typicode.com/todos?_limit=${page ? limit * page : limit}`,
+    );
+  }
 
-  const todos = await reponse.json();
+  const todos = await response.json();
 
   return { todos };
 }

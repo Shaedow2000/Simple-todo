@@ -6,8 +6,12 @@ function Home() {
     <>
       <Heading value={"Home"} />
       <section className="home-buttons-section">
-        <NavLink className={"button"}>See all tasks</NavLink>
-        <NavLink className={"button"}>Create new task</NavLink>
+        <NavLink to={"/all"} className={"button"}>
+          See all tasks
+        </NavLink>
+        <NavLink to={"/new"} className={"button"}>
+          Create new task
+        </NavLink>
       </section>
     </>
   );
