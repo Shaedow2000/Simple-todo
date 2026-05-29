@@ -49,9 +49,11 @@
     color: white;
     font-weight: 500;
     text-decoration: none;
+    padding: 12px;
+    border-radius: 12px;
 }
 #footer a.active {
-    color: green;
+    background: green;
 }
 
 .home-buttons-section {
