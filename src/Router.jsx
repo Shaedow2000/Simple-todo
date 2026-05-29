@@ -7,6 +7,7 @@ import Home from "./app/pages/Home";
 import getTodoByIdLoader from "./app/loaders/getTodoById";
 import Todo from "./app/pages/Todo";
 import New from "./app/pages/New";
+import { redirect } from "react-router";
 
 const router = createBrowserRouter([
   {
@@ -39,14 +40,16 @@ const router = createBrowserRouter([
                   body: JSON.stringify({
                     userId: 1,
                     title: data.get("title"),
+                    completed: false,
                   }),
                 },
               );
 
               const todo = await response.json();
-              console.log(todo);
 
-              return { todo };
+              return redirect(
+                `/task/${todo.id}?title=${todo.title.replaceAll(" ", "+")}`,
+              );
             },
             Component: New,
           },
