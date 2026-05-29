@@ -1,14 +1,13 @@
+import Button from "./Button";
 import "./components.css";
-
-import { NavLink } from "react-router";
 
 function Footer() {
   return (
     <div id="footer">
-      <NavLink to={"/"}>Home</NavLink>
-      <NavLink to={"/completed"}>Completed</NavLink>
-      <NavLink to={"/incomplete"}>Incomplete</NavLink>
-      <NavLink to={"/new"}>New</NavLink>
+      <Button to={"/"} value={"Home"} />
+      <Button to={"/completed"} value={"Completed"} />
+      <Button to={"/incomplete"} value={"Incomplete"} />
+      <Button to={"/new"} value={"New"} />
     </div>
   );
 }

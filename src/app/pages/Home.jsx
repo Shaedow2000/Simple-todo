@@ -1,17 +1,13 @@
-import { NavLink } from "react-router";
 import Heading from "../components/Heading";
+import Button from "../components/Button";
 
 function Home() {
   return (
     <>
       <Heading value={"Home"} />
       <section className="home-buttons-section">
-        <NavLink to={"/all"} className={"button"}>
-          See all tasks
-        </NavLink>
-        <NavLink to={"/new"} className={"button"}>
-          Create new task
-        </NavLink>
+        <Button to={"/all"} value={"Show all tasks"} />
+        <Button to={"/new"} value={"Create new task"} />
       </section>
     </>
   );

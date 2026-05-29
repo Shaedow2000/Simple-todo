@@ -47,6 +47,7 @@
 }
 #footer a {
     color: white;
+    background: transparent;
     font-weight: 500;
     text-decoration: none;
     padding: 12px;

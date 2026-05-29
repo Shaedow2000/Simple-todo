@@ -1,3 +1,4 @@
+import Button from "./Button";
 import "./components.css";
 
 function Section({ items }) {
@@ -12,9 +13,7 @@ function Section({ items }) {
       }
     >
       <h3>{item.title}</h3>
-      <button className="button">
-        {item.completed ? "Mark todo" : "Mark done"}
-      </button>
+      <Button to={null} value={item.completed ? "Mark todo" : "Mark done"} />
     </div>
   ));
 
