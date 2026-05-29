@@ -41,3 +41,23 @@
 .button:active {
     transform: scale(0.9);
 }
+
+#footer {
+    position: fixed;
+    width: 100vw;
+    height: fit-content;
+    padding: 24px;
+    bottom: 0;
+    background: black;
+    border-top: solid 2px grey;
+    display: flex;
+    justify-content: space-evenly;
+}
+#footer a {
+    color: white;
+    font-weight: 500;
+    text-decoration: none;
+}
+#footer a.active {
+    color: green;
+}
