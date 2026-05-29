@@ -2,6 +2,7 @@ import { createBrowserRouter } from "react-router";
 import RootLayout from "./layout/Root";
 import AppLayout from "./layout/App";
 import getTodosLoader from "./app/loaders/getTodos";
+import Todos from "./app/pages/Todos";
 import Home from "./app/pages/Home";
 
 const router = createBrowserRouter([
@@ -13,9 +14,13 @@ const router = createBrowserRouter([
         Component: AppLayout,
         children: [
           {
+            index: true,
+            Component: Home,
+          },
+          {
             path: ":completition",
             loader: getTodosLoader,
-            Component: Home,
+            Component: Todos,
           },
           {
             path: "new",

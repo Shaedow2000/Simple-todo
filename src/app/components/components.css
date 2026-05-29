@@ -30,16 +30,9 @@
     border-radius: 12px;
     padding: 10px;
     cursor: pointer;
-}
-
-@media (hover: hover) and (pointer: fine) {
-    .button:hover {
-        transform: scale(1.1);
-    }
-}
-
-.button:active {
-    transform: scale(0.9);
+    text-decoration: none;
+    color: black;
+    text-align: center;
 }
 
 #footer {
@@ -60,4 +53,21 @@
 }
 #footer a.active {
     color: green;
+}
+
+.home-buttons-section {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin-top: 32px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .button:hover {
+        transform: scale(1.1);
+    }
+}
+
+.button:active {
+    transform: scale(0.9);
 }
