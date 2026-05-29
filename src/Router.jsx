@@ -4,6 +4,7 @@ import AppLayout from "./layout/App";
 import getTodosLoader from "./app/loaders/getTodos";
 import Todos from "./app/pages/Todos";
 import Home from "./app/pages/Home";
+import getTodoByIdLoader from "./app/loaders/getTodoById";
 
 const router = createBrowserRouter([
   {
@@ -28,7 +29,7 @@ const router = createBrowserRouter([
           },
           {
             path: "task/:id",
-            loader: () => {},
+            loader: getTodoByIdLoader,
             Component: () => {},
           },
         ],
