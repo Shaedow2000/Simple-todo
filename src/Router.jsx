@@ -13,7 +13,7 @@ const router = createBrowserRouter([
         Component: AppLayout,
         children: [
           {
-            index: true,
+            path: ":completition",
             loader: getTodosLoader,
             Component: Home,
           },
