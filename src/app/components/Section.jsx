@@ -13,7 +13,10 @@ function Section({ items }) {
       }
     >
       <h3>{item.title}</h3>
-      <Button to={null} value={item.completed ? "Mark todo" : "Mark done"} />
+      <div className="section-buttons">
+        <Button to={null} value={item.completed ? "Mark todo" : "Mark done"} />
+        <Button to={`/task/${item.id}`} value={"view"} />
+      </div>
     </div>
   ));
 
