@@ -6,6 +6,7 @@ import Todos from "./app/pages/Todos";
 import Home from "./app/pages/Home";
 import getTodoByIdLoader from "./app/loaders/getTodoById";
 import Todo from "./app/pages/Todo";
+import New from "./app/pages/New";
 
 const router = createBrowserRouter([
   {
@@ -26,7 +27,28 @@ const router = createBrowserRouter([
           },
           {
             path: "new",
-            Component: () => {},
+            action: async ({ request }) => {
+              const data = await request.formData();
+              const response = await fetch(
+                `https://jsonplaceholder.typicode.com/todos`,
+                {
+                  method: "POST",
+                  headers: {
+                    "Content-Type": "application/json; charset=UTF-8",
+                  },
+                  body: JSON.stringify({
+                    userId: 1,
+                    title: data.get("title"),
+                  }),
+                },
+              );
+
+              const todo = await response.json();
+              console.log(todo);
+
+              return { todo };
+            },
+            Component: New,
           },
           {
             path: "task/:id",
